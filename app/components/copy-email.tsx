@@ -2,6 +2,7 @@
 
 import { useState } from 'react';
 import { Toast } from './toast';
+import { MeSpot } from './little-me/spot';
 
 const CopyEmail = ({ text = 'email', className = '' }) => {
 	const [showToast, setShowToast] = useState(false);
@@ -14,15 +15,18 @@ const CopyEmail = ({ text = 'email', className = '' }) => {
 	};
 
 	return (
-		<div className={className}>
+		<span className={className}>
 			<a
 				onClick={handleEmailClick}
+				data-me="mail"
+				data-me-on="click"
 				className="hover:underline cursor-pointer">
 				{text}
+				<MeSpot />
 			</a>
 
 			<Toast message="email copied to clipboard!" isVisible={showToast} />
-		</div>
+		</span>
 	);
 };
 

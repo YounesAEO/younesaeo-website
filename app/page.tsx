@@ -1,3 +1,4 @@
+import { MeSpot } from './components/little-me/spot';
 import OldLink from './components/old-link';
 
 export default function Home() {
@@ -14,12 +15,14 @@ export default function Home() {
 					my life story:
 				</h2>
 				<div className="space-y-8">
-					<div>
-						<h3 className="font-medium">
-							<span className="bg-orange-100 decoration-orange-300 decoration-4 underline">
+					<div data-me="">
+						<h3 className="font-medium" data-me-era={0}>
+							<MeSpot />
+							<span className="me-ink">
 								ages 2-10:
 							</span>{' '}
 							The Boogers Era.
+							<MeSpot />
 						</h3>
 						<p>
 							Not much to report here. Just boogers and some
@@ -27,12 +30,14 @@ export default function Home() {
 						</p>
 					</div>
 
-					<div>
-						<h3 className="font-medium">
-							<span className="bg-orange-100 decoration-orange-300 decoration-4 underline">
+					<div data-me="">
+						<h3 className="font-medium" data-me-era={1}>
+							<MeSpot />
+							<span className="me-ink">
 								ages 10-18:
 							</span>{' '}
 							The Good Boy Era.
+							<MeSpot />
 						</h3>
 						<p>
 							Studied hard, got good grades. Did alot of public
@@ -40,12 +45,14 @@ export default function Home() {
 						</p>
 					</div>
 
-					<div>
-						<h3 className="font-medium">
-							<span className="bg-orange-100 decoration-orange-300 decoration-4 underline">
+					<div data-me="">
+						<h3 className="font-medium" data-me-era={2}>
+							<MeSpot />
+							<span className="me-ink">
 								ages 18-22:
 							</span>{' '}
 							The Learning Era.
+							<MeSpot />
 						</h3>
 						<p>
 							Got into computer science. Learned to code. Started
@@ -53,12 +60,14 @@ export default function Home() {
 							startups.
 						</p>
 					</div>
-					<div>
-						<h3 className="font-medium">
-							<span className="bg-orange-100 decoration-orange-300 decoration-4 underline">
+					<div data-me="">
+						<h3 className="font-medium" data-me-era={3}>
+							<MeSpot />
+							<span className="me-ink">
 								ages 22-26:
 							</span>{' '}
 							The Builder Era.
+							<MeSpot />
 						</h3>
 						<p>
 							Got better at building stuff. Worked for one of{' '}
@@ -74,12 +83,14 @@ export default function Home() {
 							and building gpt wrappers.
 						</p>
 					</div>
-					<div>
-						<h3 className="font-medium">
-							<span className="bg-orange-100 decoration-orange-300 decoration-4 underline">
+					<div data-me="">
+						<h3 className="font-medium" data-me-era={4}>
+							<MeSpot />
+							<span className="me-ink">
 								ages 26-36:
 							</span>{' '}
 							The Next Era.
+							<MeSpot />
 						</h3>
 						<p>
 							Get the body of christian bale in the dark knight.

@@ -1,8 +1,9 @@
 import Link from 'next/link';
+import { MeSpot } from './little-me/spot';
 
 export function Nav() {
 	return (
-		<nav className="top-0 py-4">
+		<nav className="top-0 pb-4 pt-10" data-me="">
 			<div className="max-w-4xl mx-auto px-4">
 				<div className="flex items-center space-x-4 text-sm">
 					<Link href="/" className="hover:underline">
@@ -23,6 +24,7 @@ export function Nav() {
 					<span>·</span>
 					<Link href="/wrappers" className="hover:underline">
 						wrappers
+						<MeSpot home />
 					</Link>
 				</div>
 			</div>

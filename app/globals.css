@@ -21,3 +21,18 @@ a:hover {
   text-decoration: underline;
 }
 
+
+/* The orange highlighter on the home page. The little man draws it in; with
+   no script, or for anyone who has asked for less motion, it is just there. */
+.me-ink {
+	background-image: linear-gradient(#fdba74, #fdba74),
+		linear-gradient(#ffedd5, #ffedd5);
+	background-repeat: no-repeat;
+	background-position: 0 100%, 0 0;
+	background-size: var(--ink, 100%) 3px, var(--ink, 100%) 100%;
+}
+@media (scripting: enabled) and (prefers-reduced-motion: no-preference) {
+	.me-ink:not([data-lit]) {
+		--ink: 0%;
+	}
+}
